@@ -1,0 +1,1 @@
+/home/ekenulokamsi/k.ekenuloCOS101/week-6/practice_1/practice_2/practice_3/practice_4/practice_5/target/debug/practice_5: /home/ekenulokamsi/k.ekenuloCOS101/week-6/practice_1/practice_2/practice_3/practice_4/practice_5/src/main.rs
